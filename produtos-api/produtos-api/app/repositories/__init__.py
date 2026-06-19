@@ -1,0 +1,1 @@
+from app.repositories.produto_repository import ProdutoRepository
